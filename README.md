@@ -1,6 +1,6 @@
 # 👋 HI!
 
-데이터로 이해하고, 기술로 증명하는 **Medical AI Researcher & Engineer 박효빈(PHBeen)**입니다.  
+데이터로 이해하고, 기술로 증명하는 **Medical AI Researcher & Engineer 박효빈(PHBeen)** 입니다.  
 **Biosignal·NLP에서 Vision, Generative AI, Physical AI까지** 다양한 모달리티를 넘나들며, 임상 현장의 난제를 실질적인 기술로 해결하고 있습니다.
 
 ---
