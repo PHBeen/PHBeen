@@ -1,35 +1,29 @@
-# 👋 HI!  
-데이터로 이해하고, 기술로 증명하는 AI 엔지니지어 **PHBeen**입니다.  
-의료 데이터에서 시작해, 서비스 AI까지 직접 만들며 성장하고 있어요.
+# 👋 HI!
 
-
-
-## 🎓 Education  
-**Yonsei University – Biomedical Engineering (B.S.)**  
-*2019 — 2023*
+데이터로 이해하고, 기술로 증명하는 **Medical AI Researcher & Engineer 박효빈(PHBeen)**입니다.  
+**Biosignal·NLP에서 Vision, Generative AI, Physical AI까지** 다양한 모달리티를 넘나들며, 임상 현장의 난제를 실질적인 기술로 해결하고 있습니다.
 
 ---
-# 🧬 HyoBeen Park | AI Engineer & Researcher
 
-> **"Bridging the Gap: From Clinical Insights to Scalable AI Products"**
-> 의료 현장의 복잡한 데이터를 읽어내고, 이를 실제 문제를 해결하는 서비스로 구조화합니다.
+## 🎓 Education
 
-### 1. Full-Cycle AI Engineer (Research → Data → Service)
-* **AI Research:** ECG 및 임상 페노타입 기반 우울증 예측 모델 연구 (Accuracy 93%)
-* **Data Engineering:** 의료 데이터(ECG, EMR, DICOM) 표준화 및 자동화 파이프라인 구축 (**분석 시간 30분 → 3분 단축**)
-* **Service Engineering (MLOps):** 서버리스/CPU 환경 모델 경량화 및 실시간 모니터링 (**Latency 92% 개선, 비용 70% 절감에 기여**)
-* *실험실의 아이디어를 실제 제품(Lab to Product)으로 구현하는 전 과정을 경험했습니다.*
+* **Seoul National University** — Integrated MS/PhD in Bioengineering *(Incoming, Mar 2027)*
+* **Yonsei University** — B.S. in Biomedical Engineering *(2019 — 2023)*
 
-### 2. Model-Centric Problem Solver
-* 단순히 성능 숫자를 높이는 것이 아니라, **'모델이 왜 그렇게 판단했는가'**를 추적합니다.
-* Gradient flow, Feature map 분석을 통해 모델 내부 구조를 파악하고, 실험 결과를 자신만의 로직으로 구조화하여 정리합니다.
-* [**DistilBERT 내부 구조 분석 및 실험 리포트 보러가기**](https://hyo6490.tistory.com/7)
+---
 
-### 3. Structural Communicator
-* **Needs First:** 현장의 요구사항을 기술적 언어로 재정의하여 핵심 문제를 도출합니다.
-* **Logic Based:** “핵심 문제 → 적용 기술 → 데이터 근거” 순으로 구조화하여 명확한 해결 방향을 제시합니다.
-* 협업 시 단순 의견보다 **측정된 결과와 시각화된 데이터**를 바탕으로 소통하는 것을 선호합니다.
+## 🚀 Research & Engineering Journey
 
+> **"From Real-World Clinical Data to Scalable AI & Surgical Vision"**  
+> 병원 현장의 거친 데이터를 다루는 역량부터 실제 서비스 배포, 그리고 주도적인 임상 AI 연구까지 단계별로 확장해 왔습니다.
 
-
+1. **연세의료원 세브란스 (임상연구 참여 · Real-World Data)**
+   * 대규모 코호트 및 생체신호(ECG, EMR) 기반 임상 연구 참여
+   * 정제되지 않은 실제 병원 데이터(Real-world Data)의 전처리·표준화 파이프라인 구축 및 질환 예측 모델링
+2. **카카오테크 부트캠프 (AI 서비스 배포 · 실무 엔지니어링)**
+   * Generative AI 및 멀티모달 기반 AI 서비스 기획·개발·배포 전 과정 수행
+   * 서버리스 아키텍처 및 실시간 추론 파이프라인 최적화를 통한 프로덕션 레벨 MLOps 경험
+3. **서울대학교병원 BiLab (임상연구 주도 · Vision & Physical AI)**
+   * 다양한 의료영상 모달리티를(CT, X-ray, 임상 사진, 수술 내시경 영상) 기반으로 Computer Vision 및 3D 복원 연구 주도
+   * 수술 로봇 가이던스(2D-3D 정합) 및 수술 중 해부학적 구조 예측 등 **Physical AI · Surgical Vision** 영역으로 연구 확장
 
